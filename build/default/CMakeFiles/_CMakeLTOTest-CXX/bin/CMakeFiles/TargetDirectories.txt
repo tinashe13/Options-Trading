@@ -1,0 +1,4 @@
+C:/Users/tinas/Documents/Github/Options-Trading/build/default/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+C:/Users/tinas/Documents/Github/Options-Trading/build/default/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+C:/Users/tinas/Documents/Github/Options-Trading/build/default/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+C:/Users/tinas/Documents/Github/Options-Trading/build/default/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

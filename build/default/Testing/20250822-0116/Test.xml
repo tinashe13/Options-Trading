@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20250822-0116-Experimental"
+	Name="(empty)"
+	Generator="ctest-4.0.1"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Windows"
+	Hostname="Tinashe"
+	OSRelease=" Personal"
+	OSVersion=" (Build 9200)"
+	OSPlatform="AMD64"
+	Is64Bits="1"
+	VendorString=""
+	VendorID="Unknown Manufacturer"
+	FamilyID="0"
+	ModelID="0"
+	ModelName=""
+	ProcessorCacheSize="0"
+	NumberOfLogicalCPU="22"
+	NumberOfPhysicalCPU="16"
+	TotalVirtualMemory="32173"
+	TotalPhysicalMemory="15789"
+	LogicalProcessorsPerPhysical="1"
+	ProcessorClockFrequency="3072"
+	>
+	<Testing>
+		<StartDateTime>Aug 21 21:51 Eastern Daylight Time</StartDateTime>
+		<StartTestTime>1755827494</StartTestTime>
+		<TestList/>
+		<EndDateTime>Aug 21 21:51 Eastern Daylight Time</EndDateTime>
+		<EndTestTime>1755827494</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

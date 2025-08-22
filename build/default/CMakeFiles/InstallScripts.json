@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/tinas/Documents/Github/Options-Trading/build/default/cmake_install.cmake",
+		"C:/Users/tinas/Documents/Github/Options-Trading/build/default/src/cmake_install.cmake",
+		"C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

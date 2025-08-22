@@ -1,0 +1,5 @@
+test_bs 5 0.0149814
+test_mc 3 0.0283565
+test_rng 4 0.0153768
+test_binomial 2 0.0466183
+---

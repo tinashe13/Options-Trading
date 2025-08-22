@@ -1,0 +1,63 @@
+Start testing: Aug 21 21:36 Eastern Daylight Time
+----------------------------------------------------------
+1/4 Testing: test_bs
+1/4 Test: test_bs
+Command: "C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests/test_bs.exe"
+Directory: C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests
+"test_bs" start time: Aug 21 21:36 Eastern Daylight Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"test_bs" end time: Aug 21 21:36 Eastern Daylight Time
+"test_bs" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: test_mc
+2/4 Test: test_mc
+Command: "C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests/test_mc.exe"
+Directory: C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests
+"test_mc" start time: Aug 21 21:36 Eastern Daylight Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"test_mc" end time: Aug 21 21:36 Eastern Daylight Time
+"test_mc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: test_rng
+3/4 Test: test_rng
+Command: "C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests/test_rng.exe"
+Directory: C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests
+"test_rng" start time: Aug 21 21:36 Eastern Daylight Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"test_rng" end time: Aug 21 21:36 Eastern Daylight Time
+"test_rng" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: test_binomial
+4/4 Test: test_binomial
+Command: "C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests/test_binomial.exe"
+Directory: C:/Users/tinas/Documents/Github/Options-Trading/build/default/tests
+"test_binomial" start time: Aug 21 21:36 Eastern Daylight Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"test_binomial" end time: Aug 21 21:36 Eastern Daylight Time
+"test_binomial" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 21 21:36 Eastern Daylight Time

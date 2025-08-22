@@ -1,0 +1,25 @@
+[venue.default]
+book_levels = 10
+
+[pricing]
+engine = "auto"
+mc_paths = 200000
+mc_use_sobol = true
+binomial_steps = 1024
+
+[risk]
+var.method = "parametric"
+var.lookback_days = 250
+limits.max_notional = 5000000
+limits.per_symbol_var = 50000
+
+[strategy]
+top_n = 10
+holding_minutes = 30
+liquidity_penalty = 0.35
+
+[llm]
+enabled = true
+provider_url = "http://localhost:11434/v1"
+model = "gpt-4.1-mini"
+

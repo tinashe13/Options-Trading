@@ -1,0 +1,182 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"jsonFile" : "directory-.-Release-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "src",
+					"jsonFile" : "directory-src-Release-c94b7c2814d5a21df52c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						10
+					]
+				},
+				{
+					"build" : "tests",
+					"jsonFile" : "directory-tests-Release-70e4927a02b591d5c1f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests",
+					"targetIndexes" : 
+					[
+						6,
+						7,
+						8,
+						9
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "OptionsTrading",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "exec::@145eef247bfb46b6828c",
+					"jsonFile" : "target-exec-Release-8f33625599285a4d862e.json",
+					"name" : "exec",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "llm::@145eef247bfb46b6828c",
+					"jsonFile" : "target-llm-Release-f59656426adc83b58467.json",
+					"name" : "llm",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "md::@145eef247bfb46b6828c",
+					"jsonFile" : "target-md-Release-42a81f5d38f317868dcb.json",
+					"name" : "md",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "pricing::@145eef247bfb46b6828c",
+					"jsonFile" : "target-pricing-Release-8ffd38c3e0c6db3af54f.json",
+					"name" : "pricing",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "replayer::@145eef247bfb46b6828c",
+					"jsonFile" : "target-replayer-Release-72e1a1a2d162e6e29cc4.json",
+					"name" : "replayer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "strategy::@145eef247bfb46b6828c",
+					"jsonFile" : "target-strategy-Release-b2cd71bceb074d31abc1.json",
+					"name" : "strategy",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "test_binomial::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_binomial-Release-e0792bbc4c3c6b9e002d.json",
+					"name" : "test_binomial",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "test_bs::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_bs-Release-fe1747ac263abae485a7.json",
+					"name" : "test_bs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "test_mc::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_mc-Release-6ecfd2e3ac6e412f2d79.json",
+					"name" : "test_mc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "test_rng::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_rng-Release-b96320101e0854edfd36.json",
+					"name" : "test_rng",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "traderd::@145eef247bfb46b6828c",
+					"jsonFile" : "target-traderd-Release-435ad7ef5c555b888d3a.json",
+					"name" : "traderd",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/tinas/Documents/Github/Options-Trading/build/default",
+		"source" : "C:/Users/tinas/Documents/Github/Options-Trading"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
